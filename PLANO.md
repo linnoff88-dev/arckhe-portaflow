@@ -57,7 +57,7 @@ Asaas (pagamentos) · pytest.
 ## Estrutura de arquivos (mapa do monólito)
 
 ```
-portaflow/
+arckhe-portaflow/
 ├── docker-compose.yml          # postgres, redis, evolution-api, app
 ├── .env.example                # todas as vars documentadas, sem valores reais
 ├── pyproject.toml
